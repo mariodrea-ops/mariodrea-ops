@@ -1,5 +1,13 @@
-## Hi there 👋
+# Mario Tafoya
 
+I'm Mario Tafoya, owner of Reliable Lube Co. LLC, a mobile oil-change business in Pueblo, Colorado. I use Grok (Grok Bot, Grok Build, and the Grok CLI workflow) to build and update my business site and operations tools.
+
+## What I've built with Grok
+
+- [reliablemobileoil.com](https://reliablemobileoil.com) — the live business site, with [online booking](https://reliablemobileoil.com/book) and a [service-request form](https://reliablemobileoil.com/request)
+- [reliable-lube.apps.grok.bot](https://reliable-lube.apps.grok.bot) — a Jobber-replacement field app in progress: customers, vehicles, service records, booking, and invoicing
+
+[X @ReliableLubeCo](https://x.com/ReliableLubeCo)
 <!--
 **mariodrea-ops/mariodrea-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
